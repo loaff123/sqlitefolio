@@ -1,5 +1,9 @@
 # SQLiteFolio
 
+**Interactive demo** · [Compare two inventory migrations](https://loaff123.github.io/sqlitefolio/)
+
+**交互演示** · [对比两种库存表迁移方案](https://loaff123.github.io/sqlitefolio/#zh)
+
 A local review packet for an exact SQLite migration on a trusted sample database.
 
 SQLiteFolio preserves your source, runs each SQL candidate in a fresh disposable
